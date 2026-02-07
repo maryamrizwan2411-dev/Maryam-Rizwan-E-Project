@@ -1,0 +1,275 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+html {
+  scroll-behavior: smooth;
+}
+section {
+  scroll-margin-top: 90px;
+}
+body {
+
+font-family: 'Poppins', sans-serif;
+
+background-image: url(https://images.unsplash.com/photo-1487147264018-f937fba0c817?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+background-repeat: no-repeat;
+  background-size: cover;
+  animation: fadeIn 0.8s ease-in-out;
+
+}
+
+ h3 {
+
+font-family: 'Playfair Display', serif;
+color: #222;
+}
+
+.hero {
+  background: url('https://images.unsplash.com/photo-1523199455310-87b16c0eed11?q=80&w=1500&auto=format&fit=crop') center/cover no-repeat;
+  height: 90vh;
+  position: relative;
+}
+
+.overlay {
+
+background: rgba(0,0,0,0.45);
+
+height: 100%;
+
+width: 100%;
+
+}
+
+
+.cards.img{
+object-fit: cover;
+width: auto;
+height: 250px;
+}
+.navbar {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.product-card .card {
+
+height: 100%;
+
+}
+
+.product-card img {
+
+object-fit: cover;
+
+}
+
+.logo-wrapper {
+
+display: flex;
+
+align-items: center;
+
+position: relative;
+
+width: 220px; /* controls centering balance */
+
+text-decoration: none;
+
+color: #000;
+
+}
+
+/* LEFT ICON */
+
+.logo-icon {
+border: 2px solid #000;
+border-radius: 50%;
+font-family: 'Playfair Display', serif;
+font-size: 22px;
+font-weight: bold;
+display: flex;
+align-items: left;
+justify-content: left;
+height: 100vh;    
+  width: 100%;  
+}
+
+/* CENTERED TEXT */
+
+.logo-text-center {
+
+position: absolute;
+
+left: 50%;
+
+transform: translateX(-50%);
+
+text-align: left;
+
+}
+
+/* MAIN HEADING */
+
+.logo-text-center span {
+
+font-family: 'Playfair Display', serif;
+
+font-size: 20px;
+
+font-weight: 600;
+
+letter-spacing: 1px;
+
+}
+
+/* SUB HEADING */
+
+.logo-text-center small {
+
+display: block;
+
+font-family: 'Poppins', sans-serif;
+
+font-size: 11px;
+
+letter-spacing: 3px;
+
+text-transform: uppercase;
+
+color: #555;
+
+}
+
+.logo-wrapper:hover .logo-icon {
+
+background: #000;
+
+color: #fff;
+
+transition: 0.3s ease;
+
+}
+@keyframes fadeIn {
+
+from {
+
+opacity: 0;
+
+transform: translateY(10px);
+
+}
+
+to {
+
+opacity: 1;
+
+transform: translateY(0);
+
+}
+
+}
+
+.product-card .card {
+
+transition: transform 0.35s ease, box-shadow 0.35s ease;
+
+}
+
+.product-card .card:hover {
+
+transform: translateY(-10px) scale(1.02);
+
+box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+
+}
+
+.product-card {
+
+transition: all 0.4s ease;
+
+}
+
+.product-card.hide {
+
+opacity: 0;
+
+transform: scale(0.9);
+
+display: none;
+
+}
+
+.product-card.show {
+
+opacity: 1;
+
+transform: scale(1);
+
+display: block;
+
+}
+
+.hero h1 {
+
+animation: slideDown 1s ease forwards;
+
+}
+
+.hero p {
+
+animation: fadeUp 1.2s ease forwards;
+
+}
+
+@keyframes slideDown {
+
+from { opacity: 0; transform: translateY(-30px); }
+
+to { opacity: 1; transform: translateY(0); }
+
+}
+
+@keyframes fadeUp {
+
+from { opacity: 0; transform: translateY(20px); }
+
+to { opacity: 1; transform: translateY(0); }
+
+}
+/* General section styling */
+section {
+  padding: 60px 0;
+}
+
+/* Alternate background colors */
+.section-light {
+  background-color: #febd70eb;
+}
+
+.section-dark {
+  background-color: #b9a78f;
+}
+
+/* Section headings */
+section h2, section h3 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+/* underline below headings */
+section h2::after,
+section h3::after {
+  content: "";
+  width: 80px;
+  height: 3px;
+  background: #dc3545;
+  display: block;
+  margin: 12px auto 0;
+}
+

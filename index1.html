@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gracious Garments</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-secondary shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="index1.html">
+      <img src="Logo.png" alt="Gracious Garments Logo" height="100">
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarMenu">
+   <ul class="navbar-nav ms-auto">
+  <li class="nav-item"><a class="nav-link" href="#Home">Home</a></li>
+   <li class="nav-item"><a class="nav-link" href="#product">Products</a></li>
+   <li class="nav-item"><a class="nav-link" href="#compair">Compairision</a></li>
+   <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+   <li class="nav-item"><a class="nav-link" href="#locations">Location</a></li>
+   <li class="nav-item"><a class="nav-link" href="#contacts">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Carousel -->
+
+<section id="Home">
+<div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://images.unsplash.com/photo-1523199455310-87b16c0eed11?q=80&w=1500&auto=format&fit=crop" class="d-block w-100" alt="Men's Collection">
+      <div class="carousel-caption text-start">
+        <h1 class="display-1">Art of Tailoring</h1>
+        <p class="lead">Premium Men's Wear from Van Heusen</p>
+        <a href="#product" class="btn btn-danger">Shop Now</a>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1500&q=80" class="d-block w-100" alt="Women's Collection">
+      <div class="carousel-caption text-end">
+        <h1>Modern Grace</h1>
+        <p class="lead">New Season Women's Collection Arrivals</p>
+        <a href="#product" class="btn btn-secondary">Shop Now</a>
+      </div>
+    </div>
+  </div>
+  <!-- Carousel Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev"> 
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next"> 
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+  </section>
+  <!-- Men's Products Section -->
+<section id="product" class="">
+  <div class="container">
+  <h2 class="text-center mb-4 text-light">Men's Branded Garments</h2>
+
+  <!-- Brand Filter Buttons -->
+  <div class="text-center mb-4">
+    <button class="btn btn-outline-danger filter-btn" data-filter="all">All</button>
+    <button class="btn btn-outline-danger filter-btn" data-filter="outfitters">Outfitters</button>
+    <button class="btn btn-outline-dark filter-btn" data-filter="vanheusen">Van Heusen</button>
+    <button class="btn btn-outline-dark  filter-btn " data-filter="zara">Zara</button>
+    <button class="btn btn-outline-danger mt-2 filter-btn" data-filter="allensolly">Allen Solly</button>
+
+  </div>
+
+  <!-- Products Row -->
+  <div class="row justify-content-center g-4">
+    <!-- outfitters -->
+    <div class="col-md-4 product-card" data-brand="outfitters">
+      <div class="card h-100">
+        <img src="Outfitters 1.jpg" class="card-img-top img-fluid rounded" alt="">
+        <div class="card-body text-center">
+          <h3 class="card-title">Outfitters</h5> <h4>Ollie Linen Shirt</h4>
+          <p>PKR 1,490</p>
+          <p class="text-muted">Classic elegance</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/Outfitters.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+        <div class="col-md-4 product-card" data-brand="outfitters">
+      <div class="card h-100">
+        <img src="Outfitters2.jpg" class="card-img-top img-fluid rounded" alt="">
+        <div class="card-body text-center">
+          <h3 class="card-title">Outfitters</h3> <h4>Lightweight Flannel Button Up Shirt</h4>
+          <p>PKR 2,690</p>
+          <p class="text-muted">Classic elegance</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/Outfitters.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+     <div class="col-md-4 product-card" data-brand="outfitters">
+      <div class="card h-100">
+        <img src="Outfitters3.jpg" class="card-img-top img-fluid rounded" alt="">
+        <div class="card-body text-center">
+          <h3 class="card-title">Outfitters</h5> <h4>Lightweight Flannel Button Up Shirt</h4>
+          <p>PKR 2,690</p>
+          <p class="text-muted">Classic elegance</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/Outfitters.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+    <!-- Van Heusen -->
+    <div class="col-md-4 product-card" data-brand="vanheusen">
+      <div class="card h-100">
+        <img src="https://images-static.nykaa.com/media/catalog/product/4/d/4d65528VHSFWSLB529642White_2.jpg?tr=w-500" class="card-img-top img-fluid rounded" alt="Van Heusen Casual Shirt">
+        <div class="card-body text-center">
+          <h3 class="card-title">Van Heusen</h3> <h4>Casual Shirt</h4>
+          <p>PKR 2,490</p>
+          <p class="text-muted">Comfort & style</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/Venheusen.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+        <div class="col-md-4 product-card" data-brand="vanheusen">
+      <div class="card h-100">
+        <img src="Vanhausen1.jpg" class="card-img-top img-fluid rounded" alt="">
+        <div class="card-body text-center">
+          <h3 class="card-title">Van Heusen</h3> <h4>Cronbie Long Sleeve Slim Fit Stain Shield Grid Pattern Shirt</h4>
+          <p>PKR 2,790</p>
+          <p class="text-muted">Comfort & style </p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/Venheusen.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 product-card" data-brand="vanheusen">
+      <div class="card h-100">
+        <img src="Vanhausen2.jpg" class="card-img-top img-fluid rounded" alt="">
+        <div class="card-body text-center">
+           <h3 class="card-title">Van Heusen</h3> <h4>Cronbie Long Sleeve Slim Fit Stain Shield Grid Pattern Shirt</h4>
+           <p>PKR 2,790</p>
+          <p class="text-muted">Comfort & style</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/Venheusen.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+    <!-- Zara -->
+    <div class="col-md-4 product-card" data-brand="zara">
+      <div class="card h-100">
+        <img src="https://plus.unsplash.com/premium_photo-1674828601362-afb73c907ebe?w=400&auto=format&fit=crop&q=60" class="card-img-top img-fluid rounded" alt="Zara Premium Pants">
+        <div class="card-body text-center">
+          <h3 class="card-title">Zara</h3> <h4>Premium Pants</h4>
+          <p>PKR 2,590</p>
+          <p class="text-muted">Modern look</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/zara.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>   
+    <div class="col-md-4 product-card" data-brand="zara">
+      <div class="card h-100">
+        <img src="Zara 1.jpg" class="card-img-top img-fluid rounded" alt="">
+        <div class="card-body text-center">
+          <h3 class="card-title">Zara </h3>
+          <h4>Regular fit polo shirt made with soft-touch viscose. Lapel collar with a front button fastening. Long sleeves. Hem with side vents..</h4>
+         <p>PKR 2,890</p> 
+          <p class="text-muted">Modern look</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/zara.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+        <div class="col-md-4 product-card" data-brand="zara">
+      <div class="card h-100">
+        <img src="Zara2.jpg" class="card-img-top img-fluid rounded" alt="">
+    <div class="card-body text-center">
+          <h3 class="card-title">
+          Zara</h3> 
+          <h4>Regular Knitted fit polo shirt made with soft-touch viscose. Lapel collar with a front button fastening. Long sleeves. Hem with side vents</h4>
+          <p>PKR 2,990</p>
+          <p class="text-muted">Modern look</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/zara.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Allen Solly -->
+    <div class="col-md-4 product-card" data-brand="allensolly">
+      <div class="card h-100">
+        <img src="https://imagescdn.allensolly.com/img/app/product/3/39627790-12958323.jpg?auto=format&w=390" class="card-img-top img-fluid rounded" alt="Allen Solly Formal Wear">
+        <div class="card-body text-center">
+          <h3 class="card-title">Allen Solly</h3> <h4>Formal Wear</h4> 
+          <p>PKR 2,890</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/allensolly.pdf.pdf " download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+        <div class="col-md-4 product-card" data-brand="allensolly">
+      <div class="card h-100">
+        <img src="Allen solly1.jpg" class="card-img-top img-fluid rounded" alt="">
+        <div class="card-body text-center">
+          <h3 class="card-title">Allen Solly</h3> <h4>Custom Fit Checked Full sleeves Casual Shirt</h4>
+          <p>PKR 2,390</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/allensolly.pdf.pdf " download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+        <div class="col-md-4 product-card" data-brand="allensolly">
+      <div class="card h-100">
+        <img src="Allen solly2.jpg" class="card-img-top img-fluid rounded" alt="">
+        <div class="card-body text-center">
+          <h3 class="card-title">Allen Solly</h3> <h4>Men's Blue 100% Cotton Regular Fit Shirt</h4>
+           <p>PKR 1,393</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/allensolly.pdf.pdf " download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Outfitters -->
+    <div class="col-md-4 mb-4 product-card" data-brand="outfitters">
+      <div class="card h-100">
+        <img src="Outfitters w1.jpg" class="card-img-top img-fluid rounded">
+        <div class="card-body text-center">
+          <h3 class="mt-2">Outfitters</h3> <h4>Linen Blend Striped Shirt</h4>
+         <p>PKR 4,990</p>
+          <p class="text-muted">Premium Fabric</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/Outfitters.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+     <div class="col-md-4 mb-4 product-card" data-brand="outfitters">
+      <div class="card h-100">
+        <img src="Outfitters w2.jpg" class="card-img-top img-fluid rounded">
+        <div class="card-body text-center">
+          <h3 class="mt-2">Outfitters</h3> <h4>Wide Leg Jeans
+         Regular </h4>
+         <p>PKR 5,990</p>
+        </h5>
+          <p class="text-muted">Premium Fabric</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/Outfitters.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Van Heusen -->
+    <div class="col-md-4 mb-4 product-card" data-brand="vanheusen">
+      <div class="card h-100">
+        <img src="https://images.hawesandcurtis.com/tr:w-600,q-80/FE/FEPIA221-B40-181298-800px-1040px.jpg" class="card-img-top img-fluid rounded">
+        <div class="card-body text-center">
+          <h3 class="mt-2">Van Heusen</h3> <h4>Formal Wear</h4>
+          <p>PKR 3,290</p></h5>
+          <p class="text-muted">Classic Style</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/Venheusen.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+       <div class="col-md-4 mb-4 product-card" data-brand="vanheusen">
+      <div class="card h-100">
+        <img src="Vanheusenw2.jpg" class="card-img-top img-fluid rounded">
+        <div class="card-body text-center">
+          <h3 class="mt-2">Van Heusen</h3> <h4>Nykaa Fashion Van Heusen Ladies Formal Pants Buy Van Heusen Women Regular</h4>
+           <p>PKR 2,690</p>
+          <p class="text-muted">Classic Style</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/Venheusen.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+    <!-- Zara -->
+    <div class="col-md-4 mb-4 product-card" data-brand="zara">
+      <div class="card h-100">
+        <img src="https://images.unsplash.com/photo-1767884044631-01b6a2882908?w=400&auto=format&fit=crop&q=60" class="card-img-top img-fluid rounded">
+        <div class="card-body text-center">
+          <h3 class="mt-2">Zara</h3> <h5>Luxury Lawn</h5>
+          <p>PKR 2,990</p>
+          <p class="text-muted">Summer Collection</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/zara.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+        <div class="col-md-4 mb-4 product-card" data-brand="zara">
+      <div class="card h-100">
+        <img src="Zara w2.jpg" class="card-img-top img-fluid rounded">
+        <div class="card-body text-center">
+          <h3 class="mt-2">Zara</h3> <h4>New Parisian-Inspired</h4>  <p>PKR 2,790</p></h5>
+          <p class="text-muted">Summer Collection</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/zara.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Allen Solly -->
+    <div class="col-md-4 mb-4 product-card" data-brand="allensolly">
+      <div class="card h-100">
+        <img src="Allen sollyw1.jpg" class="card-img-top img-fluid rounded">
+        <div class="card-body text-center">
+          <h3 class="mt-2">Allen Solly</h3> <h4>Women White Solid Formal Top</h4><p>PKR 2,690</p>
+          <p class="text-muted">Smart-Casual</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/allensolly.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+   <div class="col-md-4 mb-4 product-card" data-brand="allensolly">
+      <div class="card h-100">
+        <img src="Allen sollyw3.jpg" class="card-img-top img-fluid rounded">
+        <div class="card-body text-center">
+          <h3 class="mt-2">Allen Solly</h3> <h4>Women Brown Formal Solid Top</h4> <p>PKR 2,790</p>
+          <p class="text-muted">Smart-Casual</p>
+          <button type="button" class="btn btn-danger mb-3"><i>Shop Now</i></button>
+          <p>Detailed brand info & products.</p>
+          <a href="assets/allensolly.pdf.pdf" download class="btn btn-dark">Download PDF</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--- About --->
+
+<section id="about" class="section-dark">
+  <div class="container my-5">
+  <h2 class="text-center text-light mb-4">About <span class="text-warning">Gracious Garments</span></h2>
+  <p class="text-white mb-5">
+    Gracious Garments is your one-stop destination for premium men’s and women’s clothing.
+    Inspired by luxury brands like Outfitters, Zara etc.. our mission is to bring elegance, comfort, and style
+    to every wardrobe. We offer branded clothing, curated collections, and detailed product information
+    so you can make informed choices.
+  </p>
+
+  <!-- Cards Row -->
+  
+  <div class="row text-center">
+    
+    <!-- Men Collection -->
+    
+    <div class="col-md-6 mb-4">
+      <div class="card h-100 shadow-sm">
+        <img src="https://plus.unsplash.com/premium_photo-1727942418523-0702324afe58?w=400&auto=format&fit=crop&q=60" class="card-img-top rounded" alt="Men's Collection">
+        <div class="card-body">
+          <h5 class="card-title">Men’s Collection</h5>
+          <p class="card-text">Formal & casual wear from top brands.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Women Collection -->
+    
+    <div class="col-md-6 mb-4">
+      <div class="card h-100 shadow-sm">
+        <img src="https://images.unsplash.com/photo-1764583473832-0a439620990f?w=400&auto=format&fit=crop&q=60" class="card-img-top rounded" alt="Women's Collection">
+        <div class="card-body">
+          <h5 class="card-title">Women’s Collection</h5>
+          <p class="card-text">Elegant branded dresses, kurtis & more.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  </section>
+  
+<!-- Product Comparison Section -->
+
+<section id="compair" class="section-light">
+  <div class="container">
+    <h3 class="text-center text-light mb-4">Brand Comparison</h3>
+
+    <div class="table-responsive">
+      <table class="table table-bordered text-center">
+        <thead class="table-secondary">
+          <tr>
+            <th>Brand</th>
+            <th>Fabric</th>
+            <th>Fit</th>
+            <th>Occasion</th>
+            <th>Price Range</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Van Heusen</td><td>Cotton/Wool</td><td>Regular</td><td>Formal</td><td>6k–22k</td></tr>
+          <tr><td>Outfitters</td><td>Premium Wool</td><td>Classic</td><td>Events</td><td>8k–35k</td></tr>
+          <tr><td>Allen Solly</td><td>Cotton</td><td>Slim</td><td>Casual</td><td>5k–9k</td></tr>
+          <tr><td>Zara</td><td>Cotton Blend</td><td>Modern</td><td>Trendy</td><td>6k–19k</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Location Section -->
+
+<section id="locations" class="section-dark">
+  <div class="container my-5">
+  <h2 class="text-center mb-4 text-light-emphasis">Our Store Location</h2>
+  <p class="text-center mb-4 text-light">Visit our store to explore the latest premium collections.</p>
+
+  <div class="row justify-content-center">
+    <div class="col-md-8">
+      <!-- Google Map Embed -->
+      <div class="ratio ratio-16x9">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.9999999999995!2d90.407!3d23.810!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDQ4JzQ2LjAiTiA5MMKwMjQnMzAuMCJF!5e0!3m2!1sen!2s!4v1699999999999" 
+          style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <div class="mt-3 text-center">
+        <p><strong class="text-light-emphasis">Address:</strong> <span class="text-light">123 Main Street, City, Country</span></p>
+        <p><strong class="text-light-emphasis">Phone:</strong> <span class="text-light"> +123 456 7890</span></p>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contacts" class="section-light">
+  <div class="container">
+<h2 class="text-center text-light">Contact Us</h2>
+<form class="col-md-6 mx-auto" onsubmit="return showSubmittedMessage()">
+<input class="form-control mb-2" placeholder="Name" required>
+<input class="form-control mb-2" type="email" placeholder="Email" required>
+<textarea class="form-control mb-2" placeholder="Message" required></textarea>
+<button class="btn btn-dark w-100">Submit</button>
+</form>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer class="bg-secondary text-light text-center p-4">
+<p><strong>Gracious Garments</strong></p>
+<p>📍 123 Main Street | 📞 +123 456 7890</p>
+<p>
+<a href="#about" class="text-light me-3"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-file-person-fill" viewBox="0 0 16 16">
+  <path d="M12 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2m-1 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0m-3 4c2.623 0 4.146.826 5 1.755V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-1.245C3.854 11.825 5.377 11 8 11"/>
+</svg></a>
+<a href="#locations" class="text-light me-3"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16">
+  <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/>
+</svg></a>
+<a href="#contacts" class="text-light"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone-plus-fill" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877zM12.5 1a.5.5 0 0 1 .5.5V3h1.5a.5.5 0 0 1 0 1H13v1.5a.5.5 0 0 1-1 0V4h-1.5a.5.5 0 0 1 0-1H12V1.5a.5.5 0 0 1 .5-.5"/>
+</svg>
+</a><br>
+<a href="mailto:info@graciousgarments.com" class="text-decoration-none"> <span class="link-warning link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">Send Email</span> </a> 
+</p>
+© 2026 Gracious Garments
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+  const buttons = document.querySelectorAll(".filter-btn");
+  const products = document.querySelectorAll(".product-card");
+
+  buttons.forEach(button => {
+  button.addEventListener("click", () => {
+      // Remove "active" from all buttons and add to the clicked button
+      buttons.forEach(b => b.classList.remove("active"));
+      button.classList.add("active");
+
+      const filter = button.dataset.filter;
+
+      products.forEach(product => {
+        if (filter === "all" || product.dataset.brand === filter) {
+          product.classList.remove("hide");
+          product.classList.add("show");
+        } else {
+          product.classList.remove("show");
+          product.classList.add("hide");
+        }
+      });
+    });
+  });
+});
+
+// Optional: Show "Message Sent" for Contact Page later
+function showSubmittedMessage() {
+  alert("Your inquiry has been submitted successfully!");
+  return true;
+}</script>
+</body>
+</html>
